@@ -1,0 +1,6 @@
+question,expected_scheme,retrieved_correct,answer_grounded,notes
+What is the Baby Bonus Scheme?,Baby Bonus,Yes,Yes,Retrieved official Baby Bonus source
+Who is eligible for ComCare SMTA?,ComCare SMTA,Yes,Yes,Retrieved MSF page
+What support is available for large families?,Large Families Scheme,Yes,Yes,Retrieved LifeSG Large Families page
+What is the GST Voucher?,GST Voucher,Yes,Yes,Retrieved GovBenefits GST Voucher page
+What is the Assurance Package?,Assurance Package,Yes,Yes,Retrieved GovBenefits Assurance Package page
